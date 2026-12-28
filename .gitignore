@@ -1,0 +1,9 @@
+*.mat
+*.asv
+figures/
+/matlab/resultats_*.txt
+/matlab/flux_20*.txt
+octave_copy/
+copie_octave/
+robustness/
+__pycache__/

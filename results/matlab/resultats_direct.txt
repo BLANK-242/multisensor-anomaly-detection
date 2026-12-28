@@ -1,0 +1,29 @@
+=== SURVEILLANCE EN DIRECT (source : rejeu) ===
+Calibration : 30 mesures (60 s)
+Reference : T = 27.0 deg C | H = 60.0 % | L = 199 lux
+Seuils M2 (minimum) : 1.05 deg C | 3.5 % | 52 lux
+Seuil M4 : 5.59
+M3 desactivee pour temperature : valeur constante pendant la calibration
+M3 desactivee pour humidite : valeur constante pendant la calibration
+M3 desactivee pour lumiere : valeur constante pendant la calibration
+[ 122 s] ALARME M2          T= 27.0  H= 60.0  L=  602 lux  (lumiere)
+[ 126 s] ALARME M2+M4       T= 27.0  H= 60.0  L=  602 lux  (lumiere)
+[ 138 s] ALARME M4          T= 27.0  H= 60.0  L=  602 lux  (ensemble des capteurs)
+[ 182 s] ALARME M2          T= 27.0  H= 60.0  L=  199 lux  (lumiere)
+[ 198 s] retour a la normale
+[ 242 s] ALARME M1+M2       T= 45.0  H= 60.0  L=  199 lux  (temperature)
+[ 246 s] ALARME M1+M2+M4    T= 45.0  H= 60.0  L=  199 lux  (temperature)
+[ 258 s] ALARME M1+M4       T= 45.0  H= 60.0  L=  199 lux  (temperature)
+[ 262 s] ALARME M2          T= 27.0  H= 60.0  L=  199 lux  (temperature)
+[ 278 s] retour a la normale
+[ 302 s] ALARME M1          T= 27.0  H= 60.0  L=  199 lux  (temperature, humidite)
+[ 312 s] retour a la normale
+[ 362 s] ALARME M1          T= 27.0  H= 60.0  L=  199 lux  (temperature, humidite, lumiere)
+[ 364 s] retour a la normale
+[ 436 s] ALARME M2          T= 27.0  H= 64.0  L=  199 lux  (humidite)
+[ 448 s] ALARME M2+M4       T= 27.0  H= 67.0  L=  199 lux  (humidite)
+[ 484 s] ALARME M4          T= 27.0  H= 76.0  L=  199 lux  (ensemble des capteurs)
+[ 502 s] retour a la normale
+
+Mesures surveillees : 270 (540 s)
+Mesures en alarme   : M1 16 | M2 56 | M3 0 | M4 63 | total 95

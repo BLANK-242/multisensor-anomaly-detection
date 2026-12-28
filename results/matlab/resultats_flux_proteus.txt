@@ -1,0 +1,14 @@
+=== SURVEILLANCE EN DIRECT (source : rejeu) ===
+Calibration : 30 mesures (60 s)
+Reference : T = 27.0 deg C | H = 60.0 % | L = 202 lux
+Seuils M2 (minimum) : 1.05 deg C | 3.5 % | 52 lux
+Seuil M4 : 5.59
+M3 desactivee pour temperature : valeur constante pendant la calibration
+M3 desactivee pour humidite : valeur constante pendant la calibration
+M3 desactivee pour lumiere : valeur constante pendant la calibration
+[  76 s] ALARME M2          T= 27.0  H= 60.0  L=  305 lux  (lumiere)
+[  80 s] ALARME M2+M4       T= 27.0  H= 60.0  L=  305 lux  (lumiere)
+[  86 s] ALARME M1+M2+M4    T= 42.0  H= 60.0  L=  305 lux  (temperature, lumiere)
+
+Mesures surveillees : 20 (40 s)
+Mesures en alarme   : M1 8 | M2 13 | M3 0 | M4 11 | total 13

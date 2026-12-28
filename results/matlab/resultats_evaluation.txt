@@ -1,0 +1,21 @@
+=== PARTIE 5 : EVALUATION ===
+
+Anomalie                           Couverture Methodes qui detectent
+1. Pics de temperature                 100 %   M1 plage, M2 residu, M4 Mahalanobis
+2. Valeurs manquantes (humidite)       100 %   M1 plage
+3. Capteur de lumiere bloque            96 %   M3 bloque, M4 Mahalanobis
+4. Derive de l'humidite                 87 %   M1 plage, M2 residu, M4 Mahalanobis
+5. Saut de niveau (temperature)        100 %   M1 plage, M2 residu, M4 Mahalanobis
+6. Lumiere anormale la nuit              4 %   M2 residu, M4 Mahalanobis
+
+Methode              TP     FP     FN     TN Precision  Rappel     F1
+M1 plage            230      0    638   3452      1.00    0.26   0.42
+M2 residu            16     69    852   3383      0.19    0.02   0.03
+M3 bloque           288      2    580   3450      0.99    0.33   0.50
+M4 Mahalanobis      466     13    402   3439      0.97    0.54   0.69
+FUSION              766     83    102   3369      0.90    0.88   0.89
+
+Matrice de confusion (FUSION) :
+                 Detecte non   Detecte oui
+Reel normal            3369            83
+Reel anomalie           102           766

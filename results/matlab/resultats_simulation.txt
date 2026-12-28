@@ -1,0 +1,22 @@
+
+=== EVENEMENTS (pannes aleatoires du simulateur) ===
+N°  Type             Capt Debut(h)  Duree(min) Detectee  Delai(min)  Methodes
+1   bloque           T    48.4      83         oui       9.0         M3
+2   ligne corrompue  -    54.3      1          oui       0.0         M1
+3   coupure          L    68.4      14         oui       0.0         M1+M3
+4   saut             T    72.2      60         oui       0.0         M2
+5   derive           H    75.0      250        oui       103.0       M2+M4
+6   ligne corrompue  -    82.5      2          oui       0.0         M1
+7   derive           T    86.8      279        oui       163.0       M4
+8   saut             T    95.1      113        oui       0.0         M2+M4
+9   saut             H    99.4      93         oui       0.0         M2+M4
+10  ligne corrompue  -    103.7     1          oui       0.0         M1
+11  bloque           T    108.1     52         oui       9.0         M3
+12  coupure          T    111.4     3          oui       0.0         M1
+13  coupure          H    112.5     8          oui       0.0         M1
+14  bloque           T    112.9     44         oui       9.0         M3
+
+Pannes detectees      : 14 / 14
+Fausses alarmes       : 3 episodes, 1.00 % des mesures normales
+Par mesure : TP 633 | FP 31 | FN 370 | TN 3076
+Par mesure : precision 0.95 | rappel 0.63 | F1 0.76

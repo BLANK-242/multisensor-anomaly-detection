@@ -1,0 +1,19 @@
+=== TEST DU PROJET (version 26.2.0.3468271 (R2026b) Update 2) ===
+
+Programme              Mesure                       Obtenu   Attendu        Verdict
+lancer_tout            F1 de M1 (plage)               0.42   0.41 a 0.43    OK
+lancer_tout            F1 de M2 (residu)              0.03   0.01 a 0.06    OK
+lancer_tout            F1 de M3 (bloque)               0.5   0.49 a 0.5     OK
+lancer_tout            F1 de M4 (Mahalanobis)         0.69   0.68 a 0.7     OK
+lancer_tout            F1 de la fusion                0.89   0.87 a 0.92    OK
+simulation_anomalies   F1 par mesure                  0.76   0.09 a 0.94    OK
+simulation_anomalies   Fausses alarmes (%)               1   0.5 a 15       OK
+surveillance_directe   Mesures en alarme, M1            16   16             OK
+surveillance_directe   Mesures en alarme, M2            56   56             OK
+surveillance_directe   Mesures en alarme, M3             0   0              OK
+surveillance_directe   Mesures en alarme, M4            63   63             OK
+surveillance_directe   Mesures en alarme, total         95   95             OK
+les trois              Figures enregistrees             11   11             OK
+
+13 verifications OK sur 13. Les 3 programmes fonctionnent sur cet ordinateur.
+Non teste ici : Proteus, com0com et le port COM.

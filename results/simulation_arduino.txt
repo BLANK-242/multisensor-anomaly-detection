@@ -1,0 +1,16 @@
+Fichier detectionano.ino.hex (programme compile, non inclus dans ce depot) execute dans un simulateur d'Arduino Uno (avr8js 0.21.1, 16 MHz),
+avec un DHT22 imite sur la broche 2 et une tension imitee sur A0. Les capteurs suivent flux_demo.txt.
+La ligne tronquee (no 181) imite un defaut de transmission : le programme de l'Arduino ne la produit pas.
+
+lignes 1 a 50 : 50 recues, toutes terminees par CR LF : true, vitesse 9615 bauds, ecart entre 2 lignes 2.0069 a 2.0070 s, 50 demandes au DHT22 (bas 1109 us), 98.4 s simulees en 117.1 s
+lignes 51 a 100 : 50 recues, toutes terminees par CR LF : true, vitesse 9615 bauds, ecart entre 2 lignes 2.0069 a 2.0070 s, 50 demandes au DHT22 (bas 1109 us), 98.4 s simulees en 116.4 s
+lignes 101 a 150 : 50 recues, toutes terminees par CR LF : true, vitesse 9615 bauds, ecart entre 2 lignes 2.0069 a 2.0070 s, 50 demandes au DHT22 (bas 1109 us), 98.4 s simulees en 121.7 s
+lignes 151 a 200 : 50 recues, toutes terminees par CR LF : true, vitesse 9615 bauds, ecart entre 2 lignes 2.0069 a 2.0257 s, 50 demandes au DHT22 (bas 1109 us), 98.5 s simulees en 112.1 s
+lignes 201 a 250 : 50 recues, toutes terminees par CR LF : true, vitesse 9615 bauds, ecart entre 2 lignes 2.0068 a 2.0072 s, 50 demandes au DHT22 (bas 1109 us), 98.4 s simulees en 112.2 s
+lignes 251 a 300 : 50 recues, toutes terminees par CR LF : true, vitesse 9615 bauds, ecart entre 2 lignes 2.0069 a 2.0070 s, 50 demandes au DHT22 (bas 1109 us), 98.4 s simulees en 113.2 s
+== differences entre le programme simule et flux_demo.txt (attendu : la seule ligne tronquee, no 181)
+181c181
+< 27.0,60.0,901
+---
+> 27.0,6
+lignes : 300

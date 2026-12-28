@@ -1,0 +1,51 @@
+=== M2 : ECART A LA MEDIANE GLISSANTE ===
+Capteur    bruit vrai bruit estime     seuil 5s     seuil/vrai    fausses al.
+T                0.30        0.287         1.44           4.79              0
+H                1.00        1.052         5.26           5.26              0
+L               15.00        6.531        32.66           2.18             69
+Fausses alarmes sur L : 38 avec L > 100 lux, 31 sinon
+Anomalie 1 : M2 signale 3 mesure(s) sur 3, dont 3 sur le capteur en panne
+Anomalie 2 : M2 signale 0 mesure(s) sur 11, dont 0 sur le capteur en panne
+Anomalie 3 : M2 signale 0 mesure(s) sur 301, dont 0 sur le capteur en panne
+Anomalie 4 : M2 signale 7 mesure(s) sur 301, dont 0 sur le capteur en panne
+Anomalie 5 : M2 signale 5 mesure(s) sur 201, dont 0 sur le capteur en panne
+Anomalie 6 : M2 signale 1 mesure(s) sur 51, dont 1 sur le capteur en panne
+
+=== ANOMALIE 6 : LUMIERE LA NUIT ===
+Heure : 20.3 h a 21.2 h
+Lumiere : 600 a 638 lux (plage normale 0 a 1000)
+z-score de la lumiere : 1.12 a 1.24
+Distance de Mahalanobis : 1.26 a 3.69 (seuil 3.18)
+Residu M2 maximal : 38.3 lux (seuil 32.7)
+Ecart-type M3 minimal : 4.1 lux (seuil 1.5)
+
+=== ANOMALIE 4 : DERIVE DE L'HUMIDITE ===
+M4 : premiere alarme apres 32 min, alarme continue apres 67 min (derive de 5.6 %)
+=== ANOMALIE 3 : LUMIERE BLOQUEE ===
+M3 : premiere alarme apres 6 min, derniere 7 min avant la fin
+
+=== A0 -> LUX ===
+ E (lux)  R_LDR (ohm)        N  1 pas de N vaut (lux)
+       1       127410       74                   0.02
+       2        70285      127                   0.02
+      10        17661      370                   0.05
+      20         9742      518                   0.09
+      50         4438      709                   0.27
+     100         2448      822                   0.72
+     200         1350      901                   2.16
+     500          615      964                  10.54
+     800          411      983                  24.55
+    1000          339      989                  34.95
+Pas de tension du CAN 10 bits : 5 V / 1023 = 4.89 mV
+N = 901 donne 199 lux, N = 972 donne 602 lux
+
+=== REGLE DE FUSION ===
+Regle                        TP     FP     FN     TN Precision  Rappel     F1
+au moins 1 (OU, projet)     766     83    102   3369      0.90    0.88   0.89
+au moins 2 sur 4            227      1    641   3451      1.00    0.26   0.41
+Anomalie 1 : 100 % avec le OU, 100 % avec 2 sur 4
+Anomalie 2 : 100 % avec le OU,   0 % avec 2 sur 4
+Anomalie 3 :  96 % avec le OU,   0 % avec 2 sur 4
+Anomalie 4 :  87 % avec le OU,   7 % avec 2 sur 4
+Anomalie 5 : 100 % avec le OU, 100 % avec 2 sur 4
+Anomalie 6 :   4 % avec le OU,   0 % avec 2 sur 4
